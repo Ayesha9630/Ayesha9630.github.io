@@ -515,6 +515,12 @@ section::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:no
  .bar .drawer .wrap{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px}
  .bar .drawer a{font-size:16px;min-height:50px}
 }
+.language-picker{display:none}
+@media screen and (max-width:1080px){
+ .language-picker{display:inline-flex;position:relative;align-items:center;color:var(--ink)}
+ .language-picker #mobileLang{-webkit-appearance:none;appearance:none;padding-inline:7px 21px;cursor:pointer}
+ .language-picker svg{position:absolute;inset-inline-end:6px;pointer-events:none}
+}
 </style>
 </head>
 <body>
@@ -534,7 +540,7 @@ section::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:no
       <a class="nl" href="#cv" data-i="nav_cv">CV</a>
       <a class="nl" href="#contact" data-i="nav_contact">Contact</a>
       <span class="tools">
-        <select id="mobileLang" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="fr">FR</option><option value="ru">RU</option><option value="kk">KZ</option><option value="ar">AR</option></select>
+        <span class="language-picker"><select id="mobileLang" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="fr">FR</option><option value="ru">RU</option><option value="kk">KZ</option><option value="ar">AR</option></select><svg aria-hidden="true" width="12" height="16" viewBox="0 0 12 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6L6 2L10 6M2 10L6 14L10 10"/></svg></span>
         <span class="lang" id="lang" role="group" aria-label="Language">
           <button type="button" data-l="en" aria-pressed="true">EN</button>
           <button type="button" data-l="zh" aria-pressed="false">中文</button>
